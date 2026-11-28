@@ -1,11 +1,11 @@
 {
-    "version": "1.1.1.8",
+    "version": "1.1.1.9",
     "description": "Automated MPEG2-TS Transcoder",
     "homepage": "https://github.com/rigaya/Amatsukaze",
     "checkver": "github",
     "license": "MIT",
-    "url": "https://github.com/rigaya/Amatsukaze/releases/download/1.1.1.8/Amatsukaze_1.1.1.8.7z",
-    "hash": "fdf3416c10dd5c02b1b04ce04471dc08ecf9e0fb1b7d65ef54215d1505b7b99b",
+    "url": "https://github.com/rigaya/Amatsukaze/releases/download/1.1.1.9/Amatsukaze_1.1.1.9.7z",
+    "hash": "e21adcff98619e3a22ac73e4e5fb58acb85e7d120dadb5aa301568dddc1357c0",
     "pre_install": [
         "if (Test-Path \"$dir\\Amatsukaze\") {",
         "    Move-Item \"$dir\\Amatsukaze\\*\" \"$dir\" -Force",
