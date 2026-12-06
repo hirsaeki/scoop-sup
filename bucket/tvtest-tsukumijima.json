@@ -1,11 +1,11 @@
 {
-    "version": "0.10.0-260730",
+    "version": "0.10.0-261205",
     "description": "tvtest build by tsukumijima",
     "homepage": "https://blog.tsukumijima.net/article/ts-dtv-soft/",
     "checkver": "TVTest-([\\d.]+-[\\d]+)\\.zip.*href",
     "license": "MIT",
-    "url": "https://github.com/tsukumijima/DTV-Builds/raw/master/TVTest-0.10.0-260730.zip",
-    "hash": "9cbab47cfd86e1570cbc3a2f09c7337afa7c6bd6d0b77c892757f8358d08a4f5",
+    "url": "https://github.com/tsukumijima/DTV-Builds/raw/master/TVTest-0.10.0-261205.zip",
+    "hash": "649f7c9616908d9fcfc80a62e3e16f42c4248bc2395d43bcd562e9a89215ae36",
     "bin": [
         [
             "TVTest.exe",
@@ -34,10 +34,10 @@
     ],
     "architecture": {
         "64bit": {
-            "extract_dir": "TVTest-0.10.0-260730\\TVTest_64bit"
+            "extract_dir": "TVTest-0.10.0-261205\\TVTest_64bit"
         },
         "32bit": {
-            "extract_dir": "TVTest-0.10.0-260730\\TVTest_32bit"
+            "extract_dir": "TVTest-0.10.0-261205\\TVTest_32bit"
         }
     },
     "autoupdate": {
