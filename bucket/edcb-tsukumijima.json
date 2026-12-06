@@ -1,11 +1,11 @@
 {
-    "version": "260921",
+    "version": "261128",
     "description": "edcb build by tsukumijima",
     "homepage": "https://blog.tsukumijima.net/article/ts-dtv-soft/",
     "checkver": "EDCB-([\\d]+)\\.zip.*href",
     "license": "MIT",
-    "url": "https://github.com/tsukumijima/DTV-Builds/raw/master/EDCB-260921.zip",
-    "hash": "1885e3ea550fcb74729383cf5749afa0630c6237ec1eb8651563faf0b57aa920",
+    "url": "https://github.com/tsukumijima/DTV-Builds/raw/master/EDCB-261128.zip",
+    "hash": "00a6e5d5ee9e4f987eff3340af50fdbab51460d36a766f811215040fbfbff153",
     "bin": [
         [
             "EpgDataCap_Bon.exe",
@@ -38,10 +38,10 @@
     ],
     "architecture": {
         "64bit": {
-            "extract_dir": "EDCB-260921\\EDCB_64bit"
+            "extract_dir": "EDCB-261128\\EDCB_64bit"
         },
         "32bit": {
-            "extract_dir": "EDCB-260921\\EDCB_32bit"
+            "extract_dir": "EDCB-261128\\EDCB_32bit"
         }
     },
     "autoupdate": {
