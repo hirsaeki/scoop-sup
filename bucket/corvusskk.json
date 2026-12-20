@@ -1,11 +1,11 @@
 {
-    "version": "3.3.6",
+    "version": "3.3.7",
     "description": "Japanese skk like IME.",
     "homepage": "https://github.com/nathancorvussolis/corvusskk",
     "checkver": "github",
     "license": "MS-PL",
-    "url": "https://github.com/nathancorvussolis/corvusskk/releases/download/3.3.6/corvusskk-3.3.6.exe#/setup.exe",
-    "hash": "038b2a0b4fdf59e2e97720461b84f5840e05ad4ae07b8b82ed93728b6a19deff",
+    "url": "https://github.com/nathancorvussolis/corvusskk/releases/download/3.3.7/corvusskk-3.3.7.exe#/setup.exe",
+    "hash": "4f012219ceb4c7ef0eb2a5aaa01f19cd0f0bee9f3c71045f1999fe2d9b9c5cf1",
     "installer": {
         "script": [
             "Start-Process -Wait \"$dir\\setup.exe\" -ArgumentList @('/quiet', '/norestart') -Verb RunAs",
