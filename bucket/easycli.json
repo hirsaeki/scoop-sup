@@ -1,13 +1,13 @@
 {
-    "version": "0.3.165",
+    "version": "0.3.166",
     "description": "Desktop GUI for CLIProxyAPI and AI agent configuration",
     "homepage": "https://github.com/router-for-me/EasyCLIProxyAPI",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/router-for-me/EasyCLIProxyAPI/releases/download/v0.3.165/EasyCLIProxyAPI-v0.3.165-Windows-amd64.zip",
-            "extract_dir": "EasyCLIProxyAPI-v0.3.165-Windows-amd64",
-            "hash": "eeb6449f652d5acc43bcba3e7b854460509fd49dc5d28f3ec97525a26c42b31f"
+            "url": "https://github.com/router-for-me/EasyCLIProxyAPI/releases/download/v0.3.166/EasyCLIProxyAPI-v0.3.166-Windows-amd64.zip",
+            "extract_dir": "EasyCLIProxyAPI-v0.3.166-Windows-amd64",
+            "hash": "1e25fddf28c58f2a5086db477cd204958ce01167282aafefa9d6b41663ea2589"
         }
     },
     "bin": [
